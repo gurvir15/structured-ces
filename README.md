@@ -2,10 +2,7 @@
 
 Code and data for constructing **completely entangled subspaces (CES)** from
 structured matrix families and for probing the **PPT/NPT structure** of the
-states they support. The work is motivated in part by M. Nawareg,
-*Completely entangled subspaces from Moore-like matrices*, Phys. Scr. **98**,
-095111 (2023).
-
+states they support.
 A CES of a bipartite system `C^d1 ⊗ C^d2` is a subspace containing no product
 vector; every state supported on it is entangled. This repository provides two
 complementary ways of building maximal CES — of dimension `(d1-1)(d2-1)` — from
